@@ -1,0 +1,134 @@
+.kanban-container {
+    text-align: center;
+}
+
+.kanban-container .buttons {
+    margin-bottom: 20px;
+}
+
+.kanban-container .buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: #b80c09;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.kanban-container .buttons button:hover {
+    background: #8f0907;
+}
+
+.kanban-container .board {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.kanban-container .column {
+    background: #f8f8f8;
+    flex: 1;
+    min-width: 220px;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    border-top: 4px solid #b80c09;
+}
+
+.kanban-container .column h3 {
+    margin-top: 0;
+}
+
+.kanban-container .task {
+    background: #fff7a8;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: grab;
+    user-select: none;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.kanban-container .task:active {
+    cursor: grabbing;
+}
+
+.kanban-container .task.dragging {
+    opacity: 0.5;
+    transform: scale(1.03);
+}
+
+.kanban-container .taskList {
+    min-height: 220px;
+    padding: 5px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background: #ffffff;
+    width: 320px;
+    margin: 12% auto;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h3 {
+    margin-top: 0;
+}
+
+.modal-content input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.modal-buttons {
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    padding: 8px 16px;
+    margin: 0 8px;
+    border: none;
+    background: #b80c09;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.modal-buttons button:hover {
+    background: #8f0907;
+}
+
+#clearModal .modal-content p {
+    margin-top: 10px;
+    color: #555;
+}
+
+#clearModal .modal-buttons button:last-child {
+    background: #6c757d;
+}
+
+#clearModal .modal-buttons button:last-child:hover {
+    background: #545b62;
+}
