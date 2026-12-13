@@ -84,4 +84,36 @@
     user-select: none;
     z-index: 5;
     padding: 4px;
+.tank-item {
+    cursor: grab;
+    transition: transform 0.2s;
+}
+
+.tank-item:active {
+    cursor: grabbing;
+}
+
+.tank-item .remove-btn {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #b80c09;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    line-height: 20px;
+    padding: 0;
+    text-align: center;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.tank-item:hover .remove-btn {
+    opacity: 1;
+}
+
 }
