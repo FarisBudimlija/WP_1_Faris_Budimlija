@@ -1,184 +1,200 @@
-html
-{
-    
-    background: #7b7775;
+html {
+    background: linear-gradient(135deg, #2b2d42, #5c6274);
+    min-height: 100%;
 }
 
-body
-{
-    font-size:12px;
-    font-family: Verdana, Arial, sans-serif;
-    color:#484645;
-    margin:0;
-    line-height:1.6;
+body {
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 20px 0;
+    line-height: 1.6;
 }
 
-header img
-{
-    margin: 10px 0 10px 30px;
+header, article {
+    width: 82%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
-header, article
-{
-    width:80%;
-    margin: 0px auto;
-    background-color: white;
+header {
+    border-radius: 10px 10px 0 0;
+    overflow: visible;
 }
 
-nav
-{
-    background-color: #c30f10;
-    padding:
-   
+header img {
+    margin: 15px 0 15px 30px;
 }
 
-nav a, nav a:hover, nav a:visited, nav a:active
-
-{
-    color:white;
-    padding:10px 20px;
-    display:inline-block;
-    text-transform:uppercase;
+nav {
+    background-color: #b80c09;
+    padding: 0 15px;
 }
 
-nav a
-{
-    
-    text-decoration: none;
-}
-
-nav a:hover
-{
-    
-    text-decoration: underline;
-}
-
-nav ul
-{
+nav ul {
     list-style: none;
-    margin:0;
+    margin: 0;
+    padding: 0;
 }
 
-nav ul li
-{
-    
-    display:inline-block;
+nav ul li {
+    display: inline-block;
+    position: relative;
 }
 
-a, a:hover, a:visited, a:active
-{
-    color: #c30f10;
-    font-weight:bold;
+nav a, nav a:hover, nav a:visited, nav a:active {
+    color: white;
+    padding: 12px 18px;
+    display: inline-block;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s;
 }
 
-h2, h3
-{
-    color: #c30f10;
+nav a:hover {
+    background-color: #8f0907;
 }
 
-article
-{
-    padding :20px 40px;
+/* Padajući meni (Submenu) */
+nav ul li .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #8f0907;
+    min-width: 230px;
+    z-index: 1000;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+    border-radius: 0 0 8px 8px;
+}
+
+nav ul li .submenu li {
+    display: block;
+}
+
+nav ul li .submenu li a {
+    display: block;
+    padding: 10px 16px;
+    text-transform: none;
+    font-weight: 500;
+}
+
+nav ul li .submenu li a:hover {
+    background-color: #b80c09;
+}
+
+nav ul li.dropdown:hover .submenu {
+    display: block;
+}
+
+a, a:hover, a:visited, a:active {
+    color: #b80c09;
+    font-weight: bold;
+}
+
+h2, h3 {
+    color: #b80c09;
+}
+
+article {
+    padding: 25px 40px;
     box-sizing: border-box;
-    
-    border-bottom: 2px solid #c00000;
-    min-height:600px;
+    border-bottom: 4px solid #b80c09;
+    border-radius: 0 0 10px 10px;
+    min-height: 600px;
 }
 
-article img
-{
-    float:right;
-    margin-right:15px;
-    margin-bottom:15px;
+article img {
+    float: right;
+    margin: 0 0 15px 15px;
+    border-radius: 6px;
 }
 
-footer
-{
-    padding-top: 15px;
+footer {
+    padding: 20px 0 10px;
     min-height: 30px;
-    background: #7b7775;
-    color:white;
-    text-align:center;
+    color: #e0e0e0;
+    text-align: center;
+    font-size: 13px;
 }
 
-table
-{
+table {
     border-collapse: collapse;
+    width: 100%;
 }
 
-td, th
-{
-    font-size:12px;
-    border: solid 1px #6d6c6c;
-    padding:5px 3px;
+td, th {
+    font-size: 13px;
+    border: solid 1px #cccccc;
+    padding: 8px 6px;
 }
 
-th
-{
-    color:#6d6c6c;
-    background-color: #f7dcdc;
-    height:30px;
+th {
+    color: #ffffff;
+    background-color: #b80c09;
+    height: 30px;
 }
 
-td:nth-child(4)
-{
+td:nth-child(4) {
     text-align: right;
-    padding-right: 5px;
+    padding-right: 8px;
 }
 
-tr:nth-child(odd)
-{
-    background-color: #e8e8e8;
+tr:nth-child(odd) {
+    background-color: #f4f4f4;
 }
 
-iframe
-{
-    margin-top:20px;
+iframe {
+    margin-top: 20px;
 }
 
-fieldset
-{
-    width:50%;
-    margin-bottom:15px;
-    background-color:#f0f0f0;
+fieldset {
+    width: 60%;
+    margin-bottom: 15px;
+    background-color: #f8f8f8;
+    border-radius: 6px;
+    border: 1px solid #ccc;
 }
 
-fieldset legend
-{
-    color: #c30f10;
-    font-weight:bold;
+fieldset legend {
+    color: #b80c09;
+    font-weight: bold;
 }
 
-label
-{
-    display:inline-block;
-    width:30%;
+label {
+    display: inline-block;
+    width: 30%;
 }
 
-input[type=radio] + label, input[type=checkbox] + label
-{
-    width:auto;
+input[type=radio] + label, input[type=checkbox] + label {
+    width: auto;
 }
 
-select, input[type=text], input[type=email], textarea
-{
+select, input[type=text], input[type=email], textarea {
     box-sizing: border-box;
-    width:60%;
+    width: 60%;
     margin-bottom: 5px;
+    padding: 5px;
 }
 
-input[type=checkbox]
-{
-    margin-left:30%;
+input[type=checkbox] {
+    margin-left: 30%;
 }
 
-button
-{
-    background-color: #c30f10;
-    color:white;
-    font-weight:bold;
-    border:none;
-    padding:10px 30px;
-    border-radius:5px;
-    
+button {
+    background-color: #b80c09;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8f0907;
 }
