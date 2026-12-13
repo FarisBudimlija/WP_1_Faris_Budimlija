@@ -1,0 +1,49 @@
+.whiteboard-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.whiteboard-container .toolbar {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.whiteboard-container .toolbar label {
+    font-size: 14px;
+    color: #444;
+    margin-right: 5px;
+}
+
+.whiteboard-container button {
+    background: #0078d7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.whiteboard-container button:hover {
+    background: #005fa3;
+}
+
+.whiteboard-container canvas {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    touch-action: none;
+    max-width: 100%;
+    height: auto;
+    cursor: url('marker.png') 0 30, auto;
+}   
