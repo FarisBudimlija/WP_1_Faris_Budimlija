@@ -17,7 +17,7 @@
 }
 
 .visionboard-container .toolbar button {
-    background: #b80c09;
+    background: #0056b3;
     color: white;
     border: none;
     border-radius: 6px;
@@ -28,7 +28,7 @@
 }
 
 .visionboard-container .toolbar button:hover {
-    background: #8f0907;
+    background: #003d80;
 }
 
 #board {

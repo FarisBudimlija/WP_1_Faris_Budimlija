@@ -7,6 +7,8 @@
         <link rel="stylesheet" href="css/izgled.css" type="text/css" />
         <link rel="stylesheet" href="akvarijum.css" type="text/css" />
         <link rel="icon" href="favicon.ico" />
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     </head>
     <body>
         <header>
@@ -26,7 +28,7 @@
                             <li><a href="whiteboard.html">Interaktivni Whiteboard</a></li>
                             <li><a href="visionboard.html">Vision Board</a></li>
                             <li><a href="kanban.html">Kanban ploča</a></li>
-                            <li><a href="akvarijum.html">Akvarijum</a></li>
+                          
                         </ul>
                     </li>
                     <li><a href="kontakt.html">Kontakt</a></li>
@@ -48,7 +50,7 @@
                         <option value="🐙|Hobotnica|dno">🐙 Hobotnica (Dno)</option>
                         <option value="🦀|Rak|dno">🦀 Rak (Dno)</option>
                     </select>
-                  <button id="addFishBtn">+ Dodaj ribu</button>
+                    <button id="addFishBtn">+ Dodaj ribu</button>
                 </div>
 
                 <div class="control-group">
@@ -67,13 +69,20 @@
                     <input type="color" id="waterColor" value="#0077be">
                     <button id="clearTankBtn">Očisti</button>
                 </div>
-            </div>
-            
 
-                
-        
+                <div class="control-group">
+                    <button id="feedBtn">🍤 Nahrani</button>
+                    <button id="sortZonesBtn">Sortiraj po zonama</button>
+                    <button id="saveLocalBtn">Sačuvaj</button>
+                    <button id="savePngBtn">Snimi kao PNG</button>
+                    <button id="savePdfBtn">Snimi kao PDF</button>
+                </div>
+            </div>
 
             <div id="aquarium">
+                <div class="zone-label zone-top">Površina</div>
+                <div class="zone-label zone-mid">Sredina</div>
+                <div class="zone-label zone-bot">Dno</div>
                 <div class="sand-bottom"></div>
             </div>
         </article>

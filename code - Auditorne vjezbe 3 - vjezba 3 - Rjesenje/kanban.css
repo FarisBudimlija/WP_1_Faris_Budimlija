@@ -10,7 +10,7 @@
     padding: 10px 20px;
     margin: 5px;
     border: none;
-    background: #b80c09;
+    background: #0056b3;
     color: white;
     border-radius: 6px;
     cursor: pointer;
@@ -18,7 +18,7 @@
 }
 
 .kanban-container .buttons button:hover {
-    background: #8f0907;
+    background: #003d80;
 }
 
 .kanban-container .board {
@@ -36,7 +36,7 @@
     padding: 12px;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-    border-top: 4px solid #b80c09;
+    border-top: 4px solid #0056b3;
 }
 
 .kanban-container .column h3 {
@@ -110,14 +110,14 @@
     padding: 8px 16px;
     margin: 0 8px;
     border: none;
-    background: #b80c09;
+    background: #0056b3;
     color: white;
     border-radius: 6px;
     cursor: pointer;
 }
 
 .modal-buttons button:hover {
-    background: #8f0907;
+    background: #003d80;
 }
 
 #clearModal .modal-content p {

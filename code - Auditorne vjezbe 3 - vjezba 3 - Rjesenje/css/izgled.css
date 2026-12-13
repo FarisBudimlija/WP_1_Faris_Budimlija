@@ -30,7 +30,7 @@ header img {
 }
 
 nav {
-    background-color: #b80c09;
+    background-color: #1b365d;
     padding: 0 15px;
 }
 
@@ -56,7 +56,7 @@ nav a, nav a:hover, nav a:visited, nav a:active {
 }
 
 nav a:hover {
-    background-color: #8f0907;
+    background-color: #122540;
 }
 
 /* Padajući meni (Submenu) */
@@ -65,7 +65,7 @@ nav ul li .submenu {
     position: absolute;
     top: 100%;
     left: 0;
-    background-color: #8f0907;
+    background-color: #122540;
     min-width: 230px;
     z-index: 1000;
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
@@ -84,7 +84,7 @@ nav ul li .submenu li a {
 }
 
 nav ul li .submenu li a:hover {
-    background-color: #b80c09;
+    background-color: #1b365d;
 }
 
 nav ul li.dropdown:hover .submenu {
@@ -92,18 +92,18 @@ nav ul li.dropdown:hover .submenu {
 }
 
 a, a:hover, a:visited, a:active {
-    color: #b80c09;
+    color: #1b365d;
     font-weight: bold;
 }
 
 h2, h3 {
-    color: #b80c09;
+    color: #1b365d;
 }
 
 article {
     padding: 25px 40px;
     box-sizing: border-box;
-    border-bottom: 4px solid #b80c09;
+    border-bottom: 4px solid #1b365d;
     border-radius: 0 0 10px 10px;
     min-height: 600px;
 }
@@ -135,7 +135,7 @@ td, th {
 
 th {
     color: #ffffff;
-    background-color: #b80c09;
+    background-color: #1b365d;
     height: 30px;
 }
 
@@ -161,7 +161,7 @@ fieldset {
 }
 
 fieldset legend {
-    color: #b80c09;
+    color: #1b365d;
     font-weight: bold;
 }
 
@@ -186,7 +186,7 @@ input[type=checkbox] {
 }
 
 button {
-    background-color: #b80c09;
+    background-color: #1b365d;
     color: white;
     font-weight: bold;
     border: none;
@@ -196,5 +196,5 @@ button {
 }
 
 button:hover {
-    background-color: #8f0907;
+    background-color: #122540;
 }

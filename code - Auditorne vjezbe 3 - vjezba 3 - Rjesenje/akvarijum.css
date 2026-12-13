@@ -40,7 +40,7 @@
 }
 
 .aquarium-container button {
-    background: #b80c09;
+    background: #0056b3;
     color: white;
     border: none;
     border-radius: 6px;
@@ -51,7 +51,7 @@
 }
 
 .aquarium-container button:hover {
-    background: #8f0907;
+    background: #003d80;
 }
 
 #aquarium {
@@ -77,6 +77,20 @@
     z-index: 1;
 }
 
+.zone-label {
+    position: absolute;
+    right: 10px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.55);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    pointer-events: none;
+}
+
+.zone-top { top: 15px; }
+.zone-mid { top: 45%; }
+.zone-bot { bottom: 75px; }
+
 .tank-item {
     position: absolute;
     font-size: 46px;
@@ -84,7 +98,6 @@
     user-select: none;
     z-index: 5;
     padding: 4px;
-.tank-item {
     cursor: grab;
     transition: transform 0.2s;
 }
@@ -93,11 +106,20 @@
     cursor: grabbing;
 }
 
+.tank-item.fish {
+    animation: swim 4s ease-in-out infinite;
+}
+
+@keyframes swim {
+    0%, 100% { transform: translateY(0px) translateX(0px); }
+    50% { transform: translateY(-6px) translateX(8px); }
+}
+
 .tank-item .remove-btn {
     position: absolute;
     top: -6px;
     right: -6px;
-    background: #b80c09;
+    background: #0056b3;
     color: white;
     border: none;
     border-radius: 50%;
@@ -116,4 +138,35 @@
     opacity: 1;
 }
 
+.bubble {
+    position: absolute;
+    bottom: 60px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    pointer-events: none;
+    animation: rise 5s linear forwards;
+    z-index: 2;
+}
+
+@keyframes rise {
+    0% { transform: translateY(0); opacity: 0.8; }
+    100% { transform: translateY(-480px); opacity: 0; }
+}
+
+.food-pellet {
+    position: absolute;
+    top: 10px;
+    font-size: 16px;
+    pointer-events: none;
+    animation: sink 4s linear forwards;
+    z-index: 4;
+}
+
+@keyframes sink {
+    0% { transform: translateY(0); opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(450px); opacity: 0; }
 }
