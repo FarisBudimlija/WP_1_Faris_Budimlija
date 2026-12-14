@@ -1,0 +1,39 @@
+.bingo-container {
+    text-align: center;
+}
+
+.bingo-container .content {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.bingo-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+.bingo-container td {
+    border: 1px solid #1b365d;
+    padding: 15px 10px;
+    text-align: center;
+    width: 20%;
+    font-size: 13px;
+}
+
+.bingo-container button {
+    border: none;
+    background-color: #0056b3;
+    color: white;
+    padding: 10px 22px;
+    font-size: 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.bingo-container button:hover {
+    background-color: #003d80;
+}

@@ -1,0 +1,55 @@
+.kviz-container {
+    text-align: center;
+}
+
+.kviz-container table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+.kviz-container td {
+    padding: 15px 20px;
+    text-align: left;
+    border: 1px solid #d0d7de;
+}
+
+.kviz-container h3 {
+    margin-top: 0;
+}
+
+.kviz-container label {
+    display: inline-block;
+    width: auto;
+    margin: 4px 0;
+    cursor: pointer;
+}
+
+.kviz-container input[type=checkbox],
+.kviz-container input[type=radio] {
+    margin-left: 0;
+    margin-right: 6px;
+}
+
+.kviz-container button {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    margin: 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.kviz-container button:hover {
+    background-color: #003d80;
+}
+
+#result {
+    font-weight: bold;
+    font-size: 16px;
+    color: #1b365d;
+    margin-top: 10px;
+}
