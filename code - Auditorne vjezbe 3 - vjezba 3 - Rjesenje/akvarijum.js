@@ -178,3 +178,30 @@ savePdfBtn.addEventListener("click", () => {
         pdf.save("moj_akvarijum.pdf");
     });
 });
+const emailBtn = document.getElementById("emailBtn");
+const emailModal = document.getElementById("emailModal");
+const emailInput = document.getElementById("emailInput");
+const emailSendBtn = document.getElementById("emailSendBtn");
+const emailCancelBtn = document.getElementById("emailCancelBtn");
+
+emailBtn.addEventListener("click", () => {
+    emailInput.value = "";
+    emailModal.style.display = "block";
+    emailInput.focus();
+});
+
+emailCancelBtn.addEventListener("click", () => {
+    emailModal.style.display = "none";
+});
+
+emailSendBtn.addEventListener("click", () => {
+    const email = emailInput.value.trim();
+    if (!email || !email.includes("@")) {
+        alert("Unesite ispravnu e-mail adresu.");
+        return;
+    }
+    const subject = "Interaktivni Akvarijum";
+    const body = "Pozdrav,\n\nŠaljem Vam sadržaj sa stranice Interaktivni Akvarijum.\n\nLijep pozdrav!";
+    window.location.href = "mailto:" + encodeURIComponent(email) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    emailModal.style.display = "none";
+});

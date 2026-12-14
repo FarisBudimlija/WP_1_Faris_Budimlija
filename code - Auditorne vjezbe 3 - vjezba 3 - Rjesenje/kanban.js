@@ -97,3 +97,42 @@ window.addEventListener("click", e => {
         modal.style.display = "none";
     }
 });
+const savePdfBtn = document.getElementById("savePdfBtn");
+const emailBtn = document.getElementById("emailBtn");
+const emailModal = document.getElementById("emailModal");
+const emailInput = document.getElementById("emailInput");
+const emailSendBtn = document.getElementById("emailSendBtn");
+const emailCancelBtn = document.getElementById("emailCancelBtn");
+
+savePdfBtn.addEventListener("click", () => {
+    const kanbanBoard = document.querySelector(".kanban-container .board");
+    html2canvas(kanbanBoard).then((canvas) => {
+        const imgData = canvas.toDataURL("image/png");
+        const { jsPDF } = window.jspdf;
+        const pdf = new jsPDF("landscape", "px", [canvas.width, canvas.height]);
+        pdf.addImage(imgData, "PNG", 0, 0, canvas.width, canvas.height);
+        pdf.save("kanban.pdf");
+    });
+});
+
+emailBtn.addEventListener("click", () => {
+    emailInput.value = "";
+    emailModal.style.display = "block";
+    emailInput.focus();
+});
+
+emailCancelBtn.addEventListener("click", () => {
+    emailModal.style.display = "none";
+});
+
+emailSendBtn.addEventListener("click", () => {
+    const email = emailInput.value.trim();
+    if (!email || !email.includes("@")) {
+        alert("Unesite ispravnu e-mail adresu.");
+        return;
+    }
+    const subject = "Kanban ploča";
+    const body = "Pozdrav,\n\nŠaljem Vam sadržaj sa stranice Kanban ploča.\n\nLijep pozdrav!";
+    window.location.href = "mailto:" + encodeURIComponent(email) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    emailModal.style.display = "none";
+});

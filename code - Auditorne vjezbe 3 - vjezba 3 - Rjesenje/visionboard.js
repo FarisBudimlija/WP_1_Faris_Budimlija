@@ -149,3 +149,41 @@ clearBtn.addEventListener("click", () => {
     localStorage.removeItem("visionBoardItems");
   }
 });
+const savePdfBtn = document.getElementById("savePdfBtn");
+const emailBtn = document.getElementById("emailBtn");
+const emailModal = document.getElementById("emailModal");
+const emailInput = document.getElementById("emailInput");
+const emailSendBtn = document.getElementById("emailSendBtn");
+const emailCancelBtn = document.getElementById("emailCancelBtn");
+
+savePdfBtn.addEventListener("click", () => {
+    html2canvas(board).then((canvas) => {
+        const imgData = canvas.toDataURL("image/png");
+        const { jsPDF } = window.jspdf;
+        const pdf = new jsPDF("landscape", "px", [canvas.width, canvas.height]);
+        pdf.addImage(imgData, "PNG", 0, 0, canvas.width, canvas.height);
+        pdf.save("visionboard.pdf");
+    });
+});
+
+emailBtn.addEventListener("click", () => {
+    emailInput.value = "";
+    emailModal.style.display = "block";
+    emailInput.focus();
+});
+
+emailCancelBtn.addEventListener("click", () => {
+    emailModal.style.display = "none";
+});
+
+emailSendBtn.addEventListener("click", () => {
+    const email = emailInput.value.trim();
+    if (!email || !email.includes("@")) {
+        alert("Unesite ispravnu e-mail adresu.");
+        return;
+    }
+    const subject = "Vision Board";
+    const body = "Pozdrav,\n\nŠaljem Vam sadržaj sa stranice Vision Board.\n\nLijep pozdrav!";
+    window.location.href = "mailto:" + encodeURIComponent(email) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    emailModal.style.display = "none";
+});
